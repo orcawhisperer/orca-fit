@@ -8,6 +8,7 @@
 | **Status** | Draft |
 | **Last updated** | 2026-06-28 |
 | **Product type** | B2B SaaS (white-label gym platform) |
+| **Related docs** | [Technical Spec](./TECHNICAL-SPECIFICATION.md) · [UI/UX Spec](./UI-UX-SPECIFICATION.md) · [AI Prompts](./AI-PROMPT-LIBRARY.md) · [Sales Playbook](./SALES-PLAYBOOK.md) · [Doc Index](./README.md) |
 | **Primary market** | Gyms, fitness studios, personal training businesses |
 | **Secondary market** | Members (end users via gym-branded app) |
 
@@ -1059,6 +1060,17 @@ The following are explicitly **not** in scope for the initial 12-month roadmap:
 | Version | Date | Author | Changes |
 |---|---|---|---|
 | 1.0 | 2026-06-28 | Product | Initial comprehensive PRD |
+
+### Appendix H: Extended Documentation Suite
+
+The following companion documents provide implementation-level depth:
+
+| Document | Contents |
+|---|---|
+| [TECHNICAL-SPECIFICATION.md](./TECHNICAL-SPECIFICATION.md) | Full PostgreSQL schema (20+ tables), REST API (40+ endpoints), service layer, state machines, AI pipeline, deployment |
+| [UI-UX-SPECIFICATION.md](./UI-UX-SPECIFICATION.md) | Design system, IA, 20+ screen wireframes with ASCII layouts, component library, accessibility |
+| [AI-PROMPT-LIBRARY.md](./AI-PROMPT-LIBRARY.md) | 7 production prompts, JSON schemas, validation pipeline, model config, golden test set |
+| [SALES-PLAYBOOK.md](./SALES-PLAYBOOK.md) | 12-slide deck outline, 10-min demo script, objection handling, outreach templates, pilot structure |
 
 ---
 
